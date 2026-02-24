@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Development Practical</title>
+  <!-- TASK 3: external CSS linked to both HTML files -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- semantic header with navigation -->
+  <header>
+    <nav>
+      <ul class="menu"> <!-- class selector used -->
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TASK 1: main heading and paragraphs with <br> and <hr> -->
+    <section id="introduction"> <!-- id selector used indirectly via #mainTitle inside -->
+      <h1 id="mainTitle"> My Web Development Journey</h1> <!-- ID selector #mainTitle -->
+      <p>Hi! I'm Spices, a creative problem solver who recently discovered the joy of building for the web.<br>
+      I love turning ideas into interactive experiences, and I'm constantly amazed by how HTML, CSS and JavaScript work together.</p>
+      <hr> <!-- horizontal rule between paragraphs -->
+      <p>Web development fascinates me because it combines logic with design. Every layout is a puzzle, and every animation adds personality.<br>
+      I'm excited to deepen my skills and eventually contribute to open‑source projects that help people.</p>
+    </section>
+
+    <!-- TASK 2: Lists, Table & Media -->
+    <section>
+      <h2 class="section-heading">Tools & technologies I enjoy</h2> <!-- class selector .section-heading (will be styled) -->
+
+      <!-- unordered list: 3 favourite websites -->
+      <h3>🌐 Favourite learning platforms</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+        <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
+        <li><a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a></li>
+      </ul>
+
+      <!-- ordered list: 5 programming languages -->
+      <h3>📚 Languages I'm learning (in order of exploration)</h3>
+      <ol>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>PHP</li>
+        <li>SQL</li>
+      </ol>
+
+      <!-- table: 3x3 with thead, tbody -->
+      <h3>📋 Current courses</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>SUBJECT</th>
+            <th>TEACHER</th>
+            <th>MARKS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web Fundamentals</td>
+            <td>Telesphore</td>
+            <td>94%</td>
+          </tr>
+          <tr>
+            <td>JavaScript interactivity</td>
+            <td>Kazungu</td>
+            <td>97%</td>
+          </tr>
+          <tr>
+            <td>Responsive design</td>
+            <td>Cedrick</td>
+            <td>98%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- media: image + video with figure/figcaption -->
+      <h3>🎬 Code snippet of the week</h3>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+             alt="Laptop with code on screen, representing web development" 
+             style="max-width:100%; height:auto; border-radius:8px;">
+        <figcaption>Fig.1 — My setup: where ideas become markup.</figcaption>
+      </figure>
+
+      <figure>
+        <!-- simple video element (using a short free sample) -->
+        <video controls width="400" poster="https://images.unsplash.com/photo-1516116216624-53e697fedbea?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>Fig.2 — A quick coding vibe (flower video from MDN).</figcaption>
+      </figure>
+
+      <!-- hyperlink to external site (aside from lists) -->
+      <p>📌 Check out my <a href="https://github.com/" target="_blank" class="highlight">GitHub profile</a> (placeholder) for future projects.</p> <!-- class .highlight used -->
+    </section>
+
+    <!-- TASK 5: JavaScript interactivity section (at least three effects) -->
+    <section id="interactivity-demo">
+      <h2>✨ Interactive playground (JavaScript)</h2>
+      <button id="alertBtn">🔔 Click for alert</button>
+      <button id="textChangerBtn">✏️ Change text below</button>
+      <button id="colorToggleBtn">🌓 Toggle background color</button>
+      <button id="dateBtn">📅 Show current date/time</button>
+      <button id="toggleSectionBtn"> Show/Hide the next message</button>
+
+      <p id="dynamicText">This text can be changed by the button above.</p>
+      <p id="dateDisplay"></p>
+      <div id="toggleSection" style="padding: 0.5rem; background: #e3f2fd; border-radius: 6px;">
+        ⚡ This section can be hidden or shown with the toggle button.
+      </div>
+    </section>
+
+    <!-- highlight descendant selector: nav ul li a is styled via CSS -->
+  </main>
+
+  <footer>
+    <p>© 2025 My Web Development Practical — TASK 6: organised, clean & validated.</p>
+  </footer>
+
+  <!-- external JavaScript (same file for both pages) -->
+  <script src="script.js"></script>
+</body>
+</html>
